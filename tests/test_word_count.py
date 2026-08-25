@@ -16,3 +16,11 @@ def test_multiple_spaces():
 
 def test_single_word():
     assert count_words("hello") == 1
+
+
+def test_empty_string():
+    assert count_words("") == 0
+
+
+def test_whitespace_only():
+    assert count_words("   \n\t  ") == 0
